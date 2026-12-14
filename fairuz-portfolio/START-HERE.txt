@@ -1,0 +1,9 @@
+PORTOFOLIO MOHAMMAD FAIRUZ AMRULLAH
+
+CARA MENJALANKAN:
+1. Ekstrak folder fairuz-portfolio ke C:\laragon\www\
+2. Jalankan Laragon lalu klik Start All.
+3. Buka http://localhost/fairuz-portfolio/
+
+SEBELUM DIGUNAKAN:
+Edit config.php untuk mengisi email, nomor WhatsApp, dan akun media sosial milikmu.
